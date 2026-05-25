@@ -1,0 +1,31 @@
+[project]
+name = "zad-2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "backoff>=2.2.1",
+    "geopy>=2.4.1",
+    "pydantic>=2.13.4",
+    "requests>=2.33.1",
+    "types-requests>=2.33.0.20260408",
+]
+
+[dependency-groups]
+dev = [
+    "mypy>=1.20.2",
+    "ruff>=0.15.12",
+]
+
+[[tool.mypy.overrides]]
+module = ["geopy.*"]
+follow_untyped_imports = true
+
+[tool.ruff]
+# Set the maximum line length to 72.
+line-length = 72
+
+[tool.ruff.lint]
+# Add the `line-too-long` rule to the enforced rule set.
+extend-select = ["E501"]

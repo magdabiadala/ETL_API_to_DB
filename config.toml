@@ -1,0 +1,44 @@
+[server]
+base_url = "https://dummyjson.com"
+user_endpoint = "users"
+cart_endpoint = "carts/user/"
+product_endpoint = "products/"
+
+[pipeline]
+user_batch_size = 2
+max_users = 1
+get_all = 0
+user_attributes = [
+    "id",
+    "firstName",
+    "lastName",
+    "birthDate",
+    "eyeColor",
+    "hair",
+    "address",
+]
+cart_batch_size = 3
+total_max_carts = 12
+
+[database]
+database_name = "zad_2_test.db"
+table_name = "users"
+create = "src\\SQL_queries\\create_table.sql"
+insert = "src\\SQL_queries\\insert.sql"
+select = "src\\SQL_queries\\select.sql"
+
+[backup]
+filepath = "results_test.csv"
+first_row = [
+    "api_id",
+    "firstName",
+    "lastName",
+    "birthDate",
+    "eyeColor",
+    "hair_color",
+    "hair_type",
+    "lat",
+    "lng",
+    "country",
+    "favourite_category"
+]

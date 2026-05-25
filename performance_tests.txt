@@ -1,0 +1,13 @@
+with cache, 100 users: 
+Elapsed time: 268.2442 seconds
+
+no cache, 100 users: 
+Elapsed time: 332.2278 seconds
+
+---------------------------------
+
+with cache, all users: 
+Elapsed time: 275.3483 seconds
+
+with cache, all users, write to file and database:
+Elapsed time: 373.8942 seconds

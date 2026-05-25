@@ -1,0 +1,2 @@
+INSERT INTO users (api_id, firstName, lastName, birthDate, eyeColor, hair_color, hair_type, lat, lng, country, favourite_category)
+VALUES (:api_id, :firstName, :lastName, :birthDate, :eyeColor, :hair_color, :hair_type, :lat, :lng, :country, :favourite_category)
